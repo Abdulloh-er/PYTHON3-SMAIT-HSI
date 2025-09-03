@@ -1,1 +1,3 @@
-# masukan materi ke git hub
+# python3 basic
+
+MATERI PEKANAN PEMBELAJARAN PYTHON3 
